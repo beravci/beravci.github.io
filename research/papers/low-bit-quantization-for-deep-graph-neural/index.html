@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Low-bit Quantization for Deep Graph Neural Networks with Smoothness-aware Message Propagation · Bahaeddin Eravcı</title>
+<meta content="Graph neural networks become slow and memory-hungry as graphs and models grow, and deep models also suffer from oversmoothing, where the representations of neighbouring nodes become nearly identical." name="description"/>
+<meta content="noindex" name="robots"/>
+<link href="https://beravci.github.io/research/papers/low-bit-quantization-for-deep-graph-neural/" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="Low-bit Quantization for Deep Graph Neural Networks with Smoothness-aware Message Propagation" property="og:title"/>
+<meta content="Graph neural networks become slow and memory-hungry as graphs and models grow, and deep models also suffer from oversmoothing, where the representations of neighbouring nodes become nearly identical." property="og:description"/>
+<meta content="https://beravci.github.io/research/papers/low-bit-quantization-for-deep-graph-neural/" property="og:url"/>
+<meta content="https://beravci.github.io/research/papers/low-bit-quantization-for-deep-graph-neural/panel-desk.png" property="og:image"/>
+<meta content="Low-bit Quantization for Deep Graph Neural Networks with Smoothness-aware Message Propagation" name="citation_title"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="../../../assets/signal.css?v=2611302224" rel="stylesheet"/>
+<link href="../../../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ScholarlyArticle",
+ "headline": "Low-bit Quantization for Deep Graph Neural Networks with Smoothness-aware Message Propagation",
+ "name": "Low-bit Quantization for Deep Graph Neural Networks with Smoothness-aware Message Propagation",
+ "author": [
+  {
+   "@type": "Person",
+   "name": "Shuang Wang"
+  },
+  {
+   "@type": "Person",
+   "name": "Bahaeddin Eravci"
+  },
+  {
+   "@type": "Person",
+   "name": "Rustam Guliyev"
+  },
+  {
+   "@type": "Person",
+   "name": "Hakan Ferhatosmanoglu"
+  }
+ ],
+ "datePublished": "2023",
+ "isPartOf": {
+  "@type": "PublicationIssue",
+  "name": "ACM CIKM 2023"
+ },
+ "about": [
+  "General methods",
+  "Graph learning",
+  "Graphs"
+ ],
+ "url": "https://beravci.github.io/research/papers/low-bit-quantization-for-deep-graph-neural/",
+ "abstract": "Graph Neural Network (GNN) training and inference involve significant challenges of scalability with respect to both model sizes and number of layers, resulting in degradation of efficiency and accuracy for large and deep GNNs. We present an end-to-end solution that aims to address these challenges for efficient GNNs in resource constrained environments while avoiding the oversmoothing problem in deep GNNs. We introduce a quantization based approach for all stages of GNNs, from message passing in training to node classification, compressing the model and enabling efficient processing. The proposed GNN quantizer learns quantization ranges and reduces the model size with comparable accuracy even under low-bit quantization. To scale with the number of layers, we devise a message propagation mechanism in training that controls layer-wise changes of similarities between neighboring nodes. This objective is incorporated into a Lagrangian function with constraints and a differential multiplier method is utilized to iteratively find optimal embeddings. This mitigates oversmoothing and suppresses the quantization error to a bound. Significant improvements are demonstrated over state-of-the-art quantization methods and deep GNN approaches in both full-precision and quantized models. The proposed quantizer demonstrates superior performance in INT2 configurations across all stages of GNN, achieving a notable level of accuracy. In contrast, existing quantization approaches fail to generate satisfactory accuracy levels. Finally, the inference with INT2 and INT4 representations exhibits a speedup of 5.11 $\\times$ and 4.70 $\\times$ compared to full precision counterparts, respectively.",
+ "description": "Graph neural networks become slow and memory-hungry as graphs and models grow, and deep models also suffer from oversmoothing, where the representations of neighbouring nodes become nearly identical.",
+ "sameAs": [
+  "https://doi.org/10.1145/3583780.3614955"
+ ],
+ "image": [
+  "https://beravci.github.io/research/papers/low-bit-quantization-for-deep-graph-neural/panel-desk.png",
+  "https://beravci.github.io/research/papers/low-bit-quantization-for-deep-graph-neural/figure-1.png",
+  "https://beravci.github.io/research/papers/low-bit-quantization-for-deep-graph-neural/figure-2.png",
+  "https://beravci.github.io/research/papers/low-bit-quantization-for-deep-graph-neural/figure-3.png"
+ ]
+}
+</script>
+<link href="https://beravci.github.io/research/papers/low-bit-quantization-for-deep-graph-neural/" hreflang="en" rel="alternate"/><link href="https://beravci.github.io/tr/research/papers/low-bit-quantization-for-deep-graph-neural/" hreflang="tr" rel="alternate"/></head>
+<body>
+<header class="site">
+<div class="wrap bar">
+<a class="brand" href="../../../">Bahaeddin Eravcı<small>MIND LAB</small></a>
+<nav aria-label="Primary" class="primary">
+<a href="../../../">Home</a><a aria-current="page" href="../../">Research</a><a href="../../../lab/">Lab</a><a href="../../../public/">Public</a></nav>
+<div class="tools"><span aria-label="Language" class="lang" role="group"><a aria-current="true" href="./" hreflang="en" lang="en">EN</a> / <a href="../../../tr/research/papers/low-bit-quantization-for-deep-graph-neural/" hreflang="tr" lang="tr">TR</a></span><button aria-label="Toggle theme" id="theme">◐</button></div>
+</div>
+</header>
+<main>
+<article class="wrap page-head paper">
+<div class="row">
+<div class="lab">
+<a class="mono" href="../../#publications">← Research · Publications</a>
+<dl class="meta-dl">
+<dt class="label">Year</dt><dd>2023</dd>
+<dt class="label">Venue</dt><dd>ACM CIKM 2023 </dd>
+<dt class="label">Links</dt><dd class="ve"><a href="https://doi.org/10.1145/3583780.3614955" rel="noopener noreferrer" target="_blank">DOI</a> <a href="https://arxiv.org/abs/2308.14949" rel="noopener noreferrer" target="_blank">arXiv</a></dd>
+<dt class="label">Lenses</dt><dd class="tags"><a class="tag" href="../../#methods">General methods</a> <a class="tag" href="../../#m-graph">Graph learning</a> <a class="tag" href="../../#data-graph">Graphs</a></dd>
+</dl>
+</div>
+<div class="wide">
+<h1 class="ptitle">Low-bit Quantization for Deep Graph Neural Networks with Smoothness-aware Message Propagation</h1>
+<p class="au">Shuang Wang, <b>Bahaeddin Eravci</b>, Rustam Guliyev, Hakan Ferhatosmanoglu</p>
+<figure class="pfig"><a class="ppanel" href="figure-1.png"><picture><source media="(max-width:600px)" srcset="panel-mob.png"/><img alt="Figures from Low-bit Quantization for Deep Graph Neural Networks with Smoothness-aware Message Propagation" height="900" src="panel-desk.png" width="1600"/></picture></a><figcaption class="mono">From the paper. © the publisher; reproduced by the author.</figcaption></figure>
+<h2 class="h-sm">In short</h2>
+<div class="prose"><p>Graph neural networks become slow and memory-hungry as graphs and models grow, and deep models also suffer from oversmoothing, where the representations of neighbouring nodes become nearly identical. This paper quantises every stage of a GNN, from message passing in training to node classification, and learns the quantisation ranges so that the model stays accurate at very low bit widths. A message propagation scheme, posed as a constrained Lagrangian problem, controls how fast neighbouring nodes become similar from layer to layer. Accordingly, both oversmoothing and the quantisation error stay bounded, and the method keeps good accuracy with 2-bit integers, where earlier quantisation methods fail.</p></div>
+<details class="pabs"><summary class="h-sm">Abstract</summary><div class="prose small-prose"><p>Graph Neural Network (GNN) training and inference involve significant challenges of scalability with respect to both model sizes and number of layers, resulting in degradation of efficiency and accuracy for large and deep GNNs. We present an end-to-end solution that aims to address these challenges for efficient GNNs in resource constrained environments while avoiding the oversmoothing problem in deep GNNs. We introduce a quantization based approach for all stages of GNNs, from message passing in training to node classification, compressing the model and enabling efficient processing. The proposed GNN quantizer learns quantization ranges and reduces the model size with comparable accuracy even under low-bit quantization. To scale with the number of layers, we devise a message propagation mechanism in training that controls layer-wise changes of similarities between neighboring nodes. This objective is incorporated into a Lagrangian function with constraints and a differential multiplier method is utilized to iteratively find optimal embeddings. This mitigates oversmoothing and suppresses the quantization error to a bound. Significant improvements are demonstrated over state-of-the-art quantization methods and deep GNN approaches in both full-precision and quantized models. The proposed quantizer demonstrates superior performance in INT2 configurations across all stages of GNN, achieving a notable level of accuracy. In contrast, existing quantization approaches fail to generate satisfactory accuracy levels. Finally, the inference with INT2 and INT4 representations exhibits a speedup of 5.11 $\times$ and 4.70 $\times$ compared to full precision counterparts, respectively.</p></div></details>
+<h2 class="h-sm">More in General methods</h2>
+<ul class="related"><li><a href="../large-language-model-based-data-augmentation-for/">Large Language Model Based Data Augmentation for Turkish Named Entity Recognition</a> <span class="mono">2025</span></li><li><a href="../diverse-relevance-feedback-for-time-series-with/">Diverse Relevance Feedback for Time Series with Autoencoder Based Summarizations</a> <span class="mono">2018</span></li><li><a href="../diversity-based-relevance-feedback-for-time-series/">Diversity Based Relevance Feedback for Time Series Search</a> <span class="mono">2013</span></li></ul>
+</div>
+</div>
+</article>
+</main>
+<footer class="site"><div class="wrap"><div class="row"><div class="lab"><span class="label">MIND Lab · TOBB ETÜ</span></div>
+<div class="wide"><p>Bahaeddin Eravcı, Department of Artificial Intelligence Engineering, TOBB University of Economics and Technology, Ankara, Türkiye.</p></div></div></div></footer>
+<script>
+document.getElementById('theme').onclick=function(){var r=document.documentElement,d=r.dataset.theme==='dark'||(!r.dataset.theme&&matchMedia('(prefers-color-scheme: dark)').matches);r.dataset.theme=d?'light':'dark'};
+</script>
+</body>
+</html>

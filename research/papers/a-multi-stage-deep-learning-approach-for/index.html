@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>A Multi-Stage Deep Learning Approach for BI-RADS Classification and Lesion Detection in Mammography · Bahaeddin Eravcı</title>
+<meta content="Reading mammograms consistently is hard, and BI-RADS categories guide what happens next for the patient. This student-led paper builds a deep learning pipeline that classifies mammograms into four BI-RADS categories and detects masses and calcifications." name="description"/>
+<meta content="noindex" name="robots"/>
+<link href="https://beravci.github.io/research/papers/a-multi-stage-deep-learning-approach-for/" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="A Multi-Stage Deep Learning Approach for BI-RADS Classification and Lesion Detection in Mammography" property="og:title"/>
+<meta content="Reading mammograms consistently is hard, and BI-RADS categories guide what happens next for the patient. This student-led paper builds a deep learning pipeline that classifies mammograms into four BI-RADS categories and detects masses and calcifications." property="og:description"/>
+<meta content="https://beravci.github.io/research/papers/a-multi-stage-deep-learning-approach-for/" property="og:url"/>
+<meta content="https://beravci.github.io/research/papers/a-multi-stage-deep-learning-approach-for/panel-desk.png" property="og:image"/>
+<meta content="A Multi-Stage Deep Learning Approach for BI-RADS Classification and Lesion Detection in Mammography" name="citation_title"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="../../../assets/signal.css?v=2611302224" rel="stylesheet"/>
+<link href="../../../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ScholarlyArticle",
+ "headline": "A Multi-Stage Deep Learning Approach for BI-RADS Classification and Lesion Detection in Mammography",
+ "name": "A Multi-Stage Deep Learning Approach for BI-RADS Classification and Lesion Detection in Mammography",
+ "author": [
+  {
+   "@type": "Person",
+   "name": "Oğuz Deniz"
+  },
+  {
+   "@type": "Person",
+   "name": "Umut Özdemir"
+  },
+  {
+   "@type": "Person",
+   "name": "Korhan Sevinç"
+  },
+  {
+   "@type": "Person",
+   "name": "Bahaeddin Eravcı"
+  }
+ ],
+ "datePublished": "2025",
+ "isPartOf": {
+  "@type": "PublicationIssue",
+  "name": "ICHSM 2025"
+ },
+ "about": [
+  "Health",
+  "Deep learning for images",
+  "Images"
+ ],
+ "url": "https://beravci.github.io/research/papers/a-multi-stage-deep-learning-approach-for/",
+ "abstract": "Accurate interpretation of mammographic images is crucial for early breast cancer detection and BI-RADS classification, yet traditional manual methods face challenges in consistency and efficiency. This study develops a comprehensive deep learning pipeline for automated BI-RADS classification (categories 1, 2, 4, and 5) and detection of masses and calcifications in mammographic images. We designed a 3-stage preprocessing pipeline including image conversion, breast region localization, and contrast enhancement to minimize information loss from raw DICOM images. A patient-ID-based data split was employed to prevent data leakage, utilizing dual mammographic views for each patient. Multiple deep learning architectures were evaluated for classification, with EfficientNet, ResNet, DenseNet, ConvNeXt, and DINOv2 models tested using transfer learning approaches. We incorporated a Weighted Double Constraint Classifier (WDCC) for hierarchical classification, first distinguishing between benign and malignant cases, then performing intra-class classification. For detection tasks, YOLO variants were trained with data augmentation strategies, and a novel RGB fusion approach was developed for grayscale mammography images. The EfficientNet-B3 achieved the highest classification performance with 80% accuracy for 4-class BI-RADS classification. The WDCC architecture showed superior performance for benign-malignant classification but reduced effectiveness for intra-class distinctions. For detection, the RGB fusion approach yielded the highest performance for mass detection. Our pipeline demonstrates effective combination of preprocessing techniques, hierarchical classification, and detection approaches for automated mammography analysis, with potential to enhance radiologist workflow efficiency and improve breast cancer detection rates in clinical practice.",
+ "description": "Reading mammograms consistently is hard, and BI-RADS categories guide what happens next for the patient. This student-led paper builds a deep learning pipeline that classifies mammograms into four BI-RADS categories and detects masses and calcifications.",
+ "image": [
+  "https://beravci.github.io/research/papers/a-multi-stage-deep-learning-approach-for/panel-desk.png",
+  "https://beravci.github.io/research/papers/a-multi-stage-deep-learning-approach-for/figure-1.png",
+  "https://beravci.github.io/research/papers/a-multi-stage-deep-learning-approach-for/figure-2.png"
+ ]
+}
+</script>
+<link href="https://beravci.github.io/research/papers/a-multi-stage-deep-learning-approach-for/" hreflang="en" rel="alternate"/><link href="https://beravci.github.io/tr/research/papers/a-multi-stage-deep-learning-approach-for/" hreflang="tr" rel="alternate"/></head>
+<body>
+<header class="site">
+<div class="wrap bar">
+<a class="brand" href="../../../">Bahaeddin Eravcı<small>MIND LAB</small></a>
+<nav aria-label="Primary" class="primary">
+<a href="../../../">Home</a><a aria-current="page" href="../../">Research</a><a href="../../../lab/">Lab</a><a href="../../../public/">Public</a></nav>
+<div class="tools"><span aria-label="Language" class="lang" role="group"><a aria-current="true" href="./" hreflang="en" lang="en">EN</a> / <a href="../../../tr/research/papers/a-multi-stage-deep-learning-approach-for/" hreflang="tr" lang="tr">TR</a></span><button aria-label="Toggle theme" id="theme">◐</button></div>
+</div>
+</header>
+<main>
+<article class="wrap page-head paper">
+<div class="row">
+<div class="lab">
+<a class="mono" href="../../#publications">← Research · Publications</a>
+<dl class="meta-dl">
+<dt class="label">Year</dt><dd>2025</dd>
+<dt class="label">Venue</dt><dd>ICHSM 2025 · <span class="aw">best paper award</span></dd>
+<dt class="label">Links</dt><dd class="ve"></dd>
+<dt class="label">Lenses</dt><dd class="tags"><a class="tag" href="../../#health">Health</a> <a class="tag" href="../../#m-vision">Deep learning for images</a> <a class="tag" href="../../#data-img">Images</a></dd>
+</dl>
+</div>
+<div class="wide">
+<h1 class="ptitle">A Multi-Stage Deep Learning Approach for BI-RADS Classification and Lesion Detection in Mammography</h1>
+<p class="au">Oğuz Deniz, Umut Özdemir, Korhan Sevinç, <b>Bahaeddin Eravcı</b></p>
+<figure class="pfig"><a class="ppanel" href="figure-1.png"><picture><source media="(max-width:600px)" srcset="panel-mob.png"/><img alt="Figures from A Multi-Stage Deep Learning Approach for BI-RADS Classification and Lesion Detection in Mammography" height="900" src="panel-desk.png" width="1600"/></picture></a><figcaption class="mono">From the paper. © the publisher; reproduced by the author.</figcaption></figure>
+<h2 class="h-sm">In short</h2>
+<div class="prose"><p>Reading mammograms consistently is hard, and BI-RADS categories guide what happens next for the patient. This student-led paper builds a deep learning pipeline that classifies mammograms into four BI-RADS categories and detects masses and calcifications. Raw DICOM images go through a three-stage preprocessing step, and the data are split by patient so that no patient appears in both the training and the test set. Several architectures are compared, and EfficientNet-B3 reaches 80% accuracy on the four-class task. A hierarchical classifier separates benign from malignant cases well but is weaker within each class, and an RGB fusion of the grayscale images gives the best mass detection. The paper received the best paper and best presentation awards at ICHSM 2025.</p></div>
+<details class="pabs"><summary class="h-sm">Abstract</summary><div class="prose small-prose"><p>Accurate interpretation of mammographic images is crucial for early breast cancer detection and BI-RADS classification, yet traditional manual methods face challenges in consistency and efficiency. This study develops a comprehensive deep learning pipeline for automated BI-RADS classification (categories 1, 2, 4, and 5) and detection of masses and calcifications in mammographic images. We designed a 3-stage preprocessing pipeline including image conversion, breast region localization, and contrast enhancement to minimize information loss from raw DICOM images. A patient-ID-based data split was employed to prevent data leakage, utilizing dual mammographic views for each patient. Multiple deep learning architectures were evaluated for classification, with EfficientNet, ResNet, DenseNet, ConvNeXt, and DINOv2 models tested using transfer learning approaches. We incorporated a Weighted Double Constraint Classifier (WDCC) for hierarchical classification, first distinguishing between benign and malignant cases, then performing intra-class classification. For detection tasks, YOLO variants were trained with data augmentation strategies, and a novel RGB fusion approach was developed for grayscale mammography images. The EfficientNet-B3 achieved the highest classification performance with 80% accuracy for 4-class BI-RADS classification. The WDCC architecture showed superior performance for benign-malignant classification but reduced effectiveness for intra-class distinctions. For detection, the RGB fusion approach yielded the highest performance for mass detection. Our pipeline demonstrates effective combination of preprocessing techniques, hierarchical classification, and detection approaches for automated mammography analysis, with potential to enhance radiologist workflow efficiency and improve breast cancer detection rates in clinical practice.</p></div></details>
+<h2 class="h-sm">More in Health</h2>
+<ul class="related"><li><a href="../artificial-intelligence-in-otoscopy-for-tympanic-membrane/">Artificial Intelligence in Otoscopy for Tympanic Membrane Pathologies: A State-of-the-Art Scoping Review</a> <span class="mono">2026</span></li><li><a href="../device-agnostic-deep-learning-for-tympanic-membrane/">Device Agnostic Deep Learning for Tympanic Membrane Classification</a> <span class="mono">2024</span></li></ul>
+</div>
+</div>
+</article>
+</main>
+<footer class="site"><div class="wrap"><div class="row"><div class="lab"><span class="label">MIND Lab · TOBB ETÜ</span></div>
+<div class="wide"><p>Bahaeddin Eravcı, Department of Artificial Intelligence Engineering, TOBB University of Economics and Technology, Ankara, Türkiye.</p></div></div></div></footer>
+<script>
+document.getElementById('theme').onclick=function(){var r=document.documentElement,d=r.dataset.theme==='dark'||(!r.dataset.theme&&matchMedia('(prefers-color-scheme: dark)').matches);r.dataset.theme=d?'light':'dark'};
+</script>
+</body>
+</html>
