@@ -2,6 +2,7 @@
 
 <html lang="tr">
 <head>
+<script>try{var th=localStorage.getItem('theme');if(th==='dark'||th==='light')document.documentElement.dataset.theme=th}catch(e){}</script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Araştırma · Bahaeddin Eravcı</title>
@@ -10,7 +11,7 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
-<link href="../../assets/signal.css?v=2611302224" rel="stylesheet"/>
+<link href="../../assets/signal.css?v=2611302243" rel="stylesheet"/>
 <link href="../../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://beravci.github.io/research/" hreflang="en" rel="alternate"/><link href="https://beravci.github.io/tr/research/" hreflang="tr" rel="alternate"/></head>
 <body data-t-all="tümünü göster" data-t-newer="← daha yeni" data-t-older="daha eski →" data-t-paper=" yayın" data-t-papers=" yayın">
@@ -294,7 +295,7 @@
     var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();setTimeout(function(){svg.classList.remove('by-year')},1200)}},{threshold:.45});io.observe(svg);
   });
   document.getElementById('replay').onclick=function(){svgs.forEach(play)};
-  var t=document.getElementById('theme');t.onclick=function(){var r=document.documentElement,d=r.dataset.theme==='dark'||(!r.dataset.theme&&matchMedia('(prefers-color-scheme: dark)').matches);r.dataset.theme=d?'light':'dark'};
+  var t=document.getElementById('theme');t.onclick=function(){var r=document.documentElement,d=r.dataset.theme==='dark'||(!r.dataset.theme&&matchMedia('(prefers-color-scheme: dark)').matches);r.dataset.theme=d?'light':'dark';try{localStorage.setItem('theme',r.dataset.theme)}catch(e){}};
 })();
 </script>
 </body>

@@ -2,6 +2,7 @@
 
 <html lang="tr">
 <head>
+<script>try{var th=localStorage.getItem('theme');if(th==='dark'||th==='light')document.documentElement.dataset.theme=th}catch(e){}</script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Tarih Araştırmaları ve Yapay Zeka · Bahaeddin Eravcı</title>
@@ -17,7 +18,7 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
-<link href="../../../../assets/signal.css?v=2611302224" rel="stylesheet"/>
+<link href="../../../../assets/signal.css?v=2611302243" rel="stylesheet"/>
 <link href="../../../../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
 <script type="application/ld+json">
 {
@@ -89,7 +90,7 @@
 <footer class="site"><div class="wrap"><div class="row"><div class="lab"><span class="label">MIND Lab · TOBB ETÜ</span></div>
 <div class="wide"><p>Bahaeddin Eravcı, Yapay Zeka Mühendisliği Bölümü, TOBB Ekonomi ve Teknoloji Üniversitesi.</p></div></div></div></footer>
 <script>
-document.getElementById('theme').onclick=function(){var r=document.documentElement,d=r.dataset.theme==='dark'||(!r.dataset.theme&&matchMedia('(prefers-color-scheme: dark)').matches);r.dataset.theme=d?'light':'dark'};
+document.getElementById('theme').onclick=function(){var r=document.documentElement,d=r.dataset.theme==='dark'||(!r.dataset.theme&&matchMedia('(prefers-color-scheme: dark)').matches);r.dataset.theme=d?'light':'dark';try{localStorage.setItem('theme',r.dataset.theme)}catch(e){}};
 </script>
 </body>
 </html>

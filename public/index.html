@@ -2,6 +2,7 @@
 
 <html lang="en">
 <head>
+<script>try{var th=localStorage.getItem('theme');if(th==='dark'||th==='light')document.documentElement.dataset.theme=th}catch(e){}</script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Public · Bahaeddin Eravcı</title>
@@ -10,7 +11,7 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
-<link href="../assets/signal.css?v=2611302224" rel="stylesheet"/>
+<link href="../assets/signal.css?v=2611302243" rel="stylesheet"/>
 <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://beravci.github.io/public/" hreflang="en" rel="alternate"/><link href="https://beravci.github.io/tr/public/" hreflang="tr" rel="alternate"/></head>
 <body data-t-newer="← newer" data-t-older="older →" data-t-openx="Open on X ↗">
@@ -1210,7 +1211,7 @@ https://blog.google/technology/ai/introducing-pathways-next-generation-ai-archit
   var lb=document.createElement('div'); lb.className='lightbox'; lb.hidden=true; lb.innerHTML='<img alt="">'; document.body.appendChild(lb);  // photos open large on this page
   lb.onclick=function(){lb.hidden=true}; document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.hidden=true});
   $('.ph').forEach(function(a){a.onclick=function(e){e.preventDefault();lb.querySelector('img').src=a.href;lb.querySelector('img').alt=a.querySelector('img').alt;lb.hidden=false}});
-  var t=document.getElementById('theme');t.onclick=function(){var r=document.documentElement,d=r.dataset.theme==='dark'||(!r.dataset.theme&&matchMedia('(prefers-color-scheme: dark)').matches);r.dataset.theme=d?'light':'dark'};
+  var t=document.getElementById('theme');t.onclick=function(){var r=document.documentElement,d=r.dataset.theme==='dark'||(!r.dataset.theme&&matchMedia('(prefers-color-scheme: dark)').matches);r.dataset.theme=d?'light':'dark';try{localStorage.setItem('theme',r.dataset.theme)}catch(e){}};
 })();
 </script>
 </body>
